@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>TTS Hub Unificado</title></head>
+<body>
+    <h1>Generador TTS</h1>
+    <select id="mode">
+        <option value="single">Una Voz</option>
+        <option value="multi">Múltiples Voces</option>
+    </select>
+    
+    <div id="voice-container"></div>
+    <textarea id="text" placeholder="Escribe aquí..."></textarea>
+    <button onclick="generate()">Generar</button>
+
+    <script>
+        const voices = {{ (lmnt_voices + gpt_voices) | tojson }};
+        function generate() {
+            alert("Generando...");
+        }
+    </script>
+</body>
+</html>
